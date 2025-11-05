@@ -1,0 +1,21 @@
+vector_database:
+  dense_embedding_model: "text-embedding-3-small"
+  sparse_embedding_model: "Qdrant/bm25"
+  retrieval_mode: "hybrid"
+  force_recreate: false
+  collection_name: "hiking_collection"
+  doc_path: "src/hiking_multi_agent/artifacts/data/alltrails-data.csv"
+  vector_db_path: "src/hiking_multi_agent/artifacts/vector_db"
+
+query_retrieval:
+  # save_results: false
+  # results_save_dir: "src/hiking_multi_agent/artifacts/results"
+  top_k: 5
+  similarity_threshold: 0.0
+
+chat_agent:
+  model: "gpt-4o-mini"
+  temperature: 0.0
+  max_tokens: 100
+  system_message_path: "src/hiking_multi_agent/artifacts/prompt_templates/general_system_message.txt"
+  stream_usage: false

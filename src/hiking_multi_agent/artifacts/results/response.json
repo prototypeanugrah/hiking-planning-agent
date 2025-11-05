@@ -1,0 +1,48 @@
+{
+    "content": "Response: You can do hiking and walking in Brooks Falls. The features of the trail include forest, river, views, waterfall, and wildlife.",
+    "additional_kwargs": {
+        "refusal": null
+    },
+    "response_metadata": {
+        "token_usage": {
+            "completion_tokens": 30,
+            "prompt_tokens": 983,
+            "total_tokens": 1013,
+            "completion_tokens_details": {
+                "accepted_prediction_tokens": 0,
+                "audio_tokens": 0,
+                "reasoning_tokens": 0,
+                "rejected_prediction_tokens": 0
+            },
+            "prompt_tokens_details": {
+                "audio_tokens": 0,
+                "cached_tokens": 0
+            }
+        },
+        "model_provider": "openai",
+        "model_name": "gpt-4o-mini-2024-07-18",
+        "system_fingerprint": "fp_560af6e559",
+        "id": "chatcmpl-CYbhA8ysbf6SvU8jgQvRjM1uLEjT7",
+        "service_tier": "default",
+        "finish_reason": "stop",
+        "logprobs": null
+    },
+    "type": "ai",
+    "name": null,
+    "id": "lc_run--d12ca712-0e24-4200-821b-d3ff9e2501f3-0",
+    "tool_calls": [],
+    "invalid_tool_calls": [],
+    "usage_metadata": {
+        "input_tokens": 983,
+        "output_tokens": 30,
+        "total_tokens": 1013,
+        "input_token_details": {
+            "audio": 0,
+            "cache_read": 0
+        },
+        "output_token_details": {
+            "audio": 0,
+            "reasoning": 0
+        }
+    }
+}
